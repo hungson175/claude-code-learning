@@ -1,0 +1,2 @@
+Read sum for information (u just ccreated tables sotck_prices & symbols), credential in .env file
+Eu tao bao nay, tao co problem voi table stock_prices: gia 64.5 thuc ra la 64500 (o mot so apis khac tra lai nhu vay), nhung ma neu tao sua o cac bang kia, nho dau sau nay mat "original data" thi sao ? (Day chi la 1 vi du ve ban khoan cua tao: data "ban" ko sua thi sau nay se co van de khi phoi hop voi cac apis khac - data consitency.  Con neu sua: nho sau nay can original - vi co the do tao ko biet ve finance - sua nhu the la sai ) - Van de nay phai co loi giai chung chu nhi ?
